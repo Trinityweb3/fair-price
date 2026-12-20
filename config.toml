@@ -1,0 +1,13 @@
+# sol-fair-price example config.
+# CLI flags override these values; run `sol-fair-price --help` for details.
+
+symbol = "SOLUSDT"
+print_interval_ms = 250
+stale_after_ms = 3000
+
+[venues]
+binance = 0.5
+bybit = 0.25
+okx = 0.25
+gate = 0.0
+bingx = 0.0

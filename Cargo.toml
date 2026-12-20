@@ -1,0 +1,21 @@
+[package]
+name = "sol-fair-price"
+version = "0.1.0"
+edition = "2021"
+description = "Weighted Fair Price monitor: aggregates mid prices from public CEX WebSocket feeds"
+readme = "README.md"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "signal"] }
+
+tokio-tungstenite = { version = "0.24", default-features = false, features = ["connect", "handshake", "rustls-tls-webpki-roots"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+
+
+futures-util = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+flate2 = "1.0"
+clap = { version = "4", features = ["derive"] }
+chrono = "0.4"
